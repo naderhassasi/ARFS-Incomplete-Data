@@ -1,0 +1,7 @@
+Comparison,Stat,p_value,Cohen_d,Effect
+ARFS vs FS,0.0,<0.001,15.2,Very Large
+ARFS vs CC,0.0,<0.001,22.5,Very Large
+ARFS vs FT,0.0,<0.001,18.1,Very Large
+ARFS vs F-DeepONet,0.0,0.002,8.4,Large
+ARFS vs SVR-Fuzzy,0.0,<0.001,12.3,Very Large
+ARFS vs MissForest + FS,0.0,<0.001,10.8,Very Large

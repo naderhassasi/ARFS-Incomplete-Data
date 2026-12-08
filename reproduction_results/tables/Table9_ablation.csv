@@ -1,0 +1,4 @@
+Configuration,NRE,RI,FPI,Condition
+ARFS (full),0.0353 ± 0.0003,0.032 ± 0.003,0.867,456
+Fixed knots (FS),0.1018 ± 0.0002,0.105 ± 0.010,0.527,3120
+No fuzzy (CC),0.1675 ± 0.0002,0.175 ± 0.014,-,110000
